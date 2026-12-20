@@ -1,0 +1,13 @@
+package org.example.agencia.DTO;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Getter;
+
+public class LoginDTO {
+    @Getter
+    @NotBlank
+    private String identifier;
+    @Getter
+    @NotBlank
+    private String password;
+}
