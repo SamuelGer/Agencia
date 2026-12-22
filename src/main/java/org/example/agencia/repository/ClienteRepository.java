@@ -19,4 +19,5 @@ public interface ClienteRepository extends JpaRepository<Cliente, Long> {
             "WHERE c.statusCliente = :status AND c.dataFechamento BETWEEN :inicio AND :fim")
     BigDecimal somarFaturamento(StatusCliente status, LocalDate inicio, LocalDate fim);
 
+    long countByStatusClienteAndDataFechamentoBetween(StatusCliente status, LocalDate inicio, LocalDate fim);
 }
